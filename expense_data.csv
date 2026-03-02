@@ -1,0 +1,73 @@
+date,amount,description,category,transaction_type,income_source
+2026-03-01,20.0,job,,Income,Salary
+2026-03-01,20.0,job,Other,Expense,
+2026-03-01,1500.0,indigo flight,Travel,Expense,
+2026-03-01,1500.0,drugs,,Income,Other
+2026-03-01,1500.0,drugs,,Income,Other
+2026-04-09,1500.0,drugs,,Income,Other
+2026-04-09,1500.0,tax,Other,Expense,
+2026-05-01,2500.0,petrol,Other,Expense,
+2026-05-01,2500.0,netflix,Entertainment,Expense,
+2026-05-01,25000.0,netflix,Entertainment,Expense,
+2026-04-08,1000.0,prime video,,Income,Other
+2026-04-08,1000.0,flight,Travel,Expense,
+2026-04-08,1000.0,netflic,Other,Expense,
+2026-04-08,1000.0,netflix,Entertainment,Expense,
+2026-04-08,1000.0,netflix,Entertainment,Expense,
+2026-04-08,1000.0,netflix,Entertainment,Expense,
+2026-04-08,100000.0,netflix,Entertainment,Expense,
+2026-06-03,500.0,netflix,Entertainment,Expense,
+2026-06-03,500.0,electricity,Bills,Expense,
+2026-06-03,500.0,electricity,Bills,Expense,
+2026-06-03,500.0,electricity,Bills,Expense,
+2026-06-03,500.0,electricity,Bills,Expense,
+2026-06-03,50000.0,electricity,Bills,Expense,
+2026-07-09,1000.0,petrol,Fuel,Expense,
+2026-07-09,1000.0,drugs,Pharmacy,Expense,
+2026-07-09,1000.0,stocks,,Income,Investment
+2026-07-09,100000.0,stocks,Other,Expense,
+2026-07-17,100000.0,GAS,Fuel,Expense,
+2026-08-06,1000.0,GAS,Fuel,Expense,
+2026-08-06,1000.0,DOSA,Food,Expense,
+2025-11-01,1000.0,snacks,Food,Expense,
+2025-11-01,1000.0,train tickets,Travel,Expense,
+2025-11-01,1000.0,train tickets,Travel,Expense,
+2025-11-01,17000.0,train tickets,Travel,Expense,
+2025-11-01,17000.0,train tickets,Travel,Expense,
+2025-11-01,17000.0,train tickets,,Income,"The classification of income from **train tickets** depends on who is receiving the money. Here is the breakdown based on different perspectives:
+
+### 1. For a Railway Company (e.g., Amtrak, SNCF, JR Group)
+*   **Primary Classification:** **Operating Revenue**
+*   **Sub-Category:** **Service Revenue** (specifically Passenger Transport Revenue).
+*   **Description:** This is the core ""top-line"" income generated from the company's main business activity (moving people from one place to another).
+
+### 2. For a Travel Agency or Third-Party Seller (e.g., Expedia, Trainline)
+*   **Primary Classification:** **Commission Income** or **Sales Revenue**
+*   **Description:** If they act as a broker, only the commission/service fee they add is their actual income. If they buy blocks of tickets and resell them, it is classified as retail sales revenue.
+
+### 3. For a Government (State-owned Railways)
+*   **Primary Classification:** **Non-Tax Revenue**
+*   **Sub-Category:** **User Fees / Public Service Charges**
+*   **Description:** This is income earned by the government through the provision of a public service rather than through taxation.
+
+### 4. General Economic Classification
+*   **Sector:** **Tertiary Sector (Services)**
+*   **Industry:** **Transportation and Logistics**
+*   **Nature of Income:** **Earned Income** (the result of providing a specific service).
+
+---
+
+### Summary Table
+| Perspective | Classification |
+| :--- | :--- |
+| **Accounting** | Operating Revenue / Service Revenue |
+| **Economic Sector** | Tertiary Sector (Services) |
+| **Business Type** | B2C (Business to Consumer) or B2B (Business to Business) |
+| **Taxation Category** | Usually subject to VAT or GST (depending on the country) |
+
+**Note for Individuals:** For a regular person, a train ticket is almost never an ""income source""—it is an **expense**. The only exception would be if you are an authorized ticket reseller or if you are receiving a **refund** (which is a recovery of an expense, not true income)."
+2026-03-02,1000.0,electricity,Bills,Expense,
+2026-03-02,1000.0,electricity,Bills,Expense,
+2026-03-02,1000.0,electricity,Bills,Expense,
+2026-03-02,16000.0,electricity,Bills,Expense,
+2026-03-02,16000.0,indigo flight,Travel,Expense,
